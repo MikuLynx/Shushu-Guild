@@ -197,7 +197,9 @@ def main():
     if head.startswith((b"<!doctype html", b"<html")):
         sys.exit("The URL returned a web page, not a feed. Use the feed's XML link (ends in .xml / .rss) or JSON link.")
     new = parse_json(data) if head.startswith(b"{") else parse(data)
-    if not new: sys.exit("Feed parsed but contains no items — leaving news-auto.json unchanged.")
+    if not new:
+        print("Feed parsed but contains no items - leaving news-auto.json unchanged.")
+        return  # not an error: exit code 0
     try: old = json.load(open(OUT, encoding="utf-8"))
     except Exception: old = []
     merged = {post_key(n): n for n in old}

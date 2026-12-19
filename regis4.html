@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registration Season 4 — ShuShu Guild</title>
+<meta name="description" content="Register for ShuShu Guild Season 4.">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .merit-row{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .merit-row label,.merit-row input{min-width:0}.merit-row input{width:100%;box-sizing:border-box}
+  .hint{grid-column:1/-1;margin:-6px 0 0;font-size:.85rem;color:var(--ice);opacity:.8}
+  .closed-box{padding:28px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-align:center}
+  .closed-box h3{margin:0 0 8px;color:var(--gold)}
+  input:disabled,select:disabled{opacity:.55;cursor:not-allowed}
+  @media(max-width:640px){.merit-row{grid-template-columns:1fr}}
+</style>
+<script src="js/config.js"></script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">ShuShu <span>Guild</span></a>
+  <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('open')">☰</button>
+  <nav>
+    <a href="index.html#schedule">Schedule</a>
+    <a href="index.html#news">News</a>
+    <a href="season4.html">Roster</a>
+    <a href="regis4.html" class="cta">Registration Season 4</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-hero"></div>
+
+  <section id="registration" class="panel">
+    <h2>Registration — Season 4</h2>
+
+    <div id="closed-box" class="closed-box" hidden>
+      <h3>Season 4 registration is not open yet</h3>
+      <p>Please check back soon, or watch the News section on the home page.</p>
+      <p class="admin-note">Questions? Contact the administrator on Discord: <strong>mikulynx</strong></p>
+      <p><a class="register-btn is-full" href="index.html">Back to home</a></p>
+    </div>
+
+    <div id="reg-wrap" hidden>
+      <p class="sub">Fill in the form below. An officer will check your registration, and you will appear on the roster once it is approved.</p>
+
+      <div id="adblock-notice" class="blocker-notice" role="alert" hidden>
+        <strong>Please turn off your ad blocker for this site.</strong>
+        <p>An ad blocker or privacy extension (uBlock, AdBlock, Brave Shields…) can stop your registration from reaching us, even when the page says it worked. Turn it off for this site, then reload this page.</p>
+        <button type="button" id="adblock-reload">I've turned it off — reload page</button>
+      </div>
+      <div id="blocker-notice" class="blocker-notice" role="alert" hidden>
+        <strong>We can't reach the registration server.</strong>
+        <p>If you use an ad blocker or privacy extension, please <b>turn it off for this site</b>, then press the button below. Otherwise, please try again in a moment.</p>
+        <button type="button" id="blocker-recheck">I've turned it off — check again</button>
+      </div>
+
+      <form id="reg4-form" novalidate>
+        <label>In-game name
+          <input name="ign" required maxlength="40" autocomplete="off">
+        </label>
+        <label>Player ID
+          <input name="player_id" required maxlength="30" autocomplete="off">
+        </label>
+        <label>SS3 server
+          <select name="server" required>
+            <option value="">Select…</option>
+            <option>SS3-001</option>
+            <option>SS3-002</option>
+            <option>SS3-003</option>
+            <option>SS3-004</option>
+            <option>SS3-005</option>
+          </select>
+        </label>
+        <label>Country
+          <input name="country" required maxlength="40" autocomplete="country-name" data-letters placeholder="e.g. Indonesia">
+        </label>
+        <label>Contact method
+          <select name="contact_type" id="contact_type" required>
+            <option value="">Select Discord or WhatsApp…</option>
+            <option value="Discord">Discord</option>
+            <option value="WhatsApp">WhatsApp</option>
+          </select>
+        </label>
+        <label><span id="contact-label">Contact</span>
+          <input name="contact" id="contact" required maxlength="60" autocomplete="off" disabled placeholder="Choose Discord or WhatsApp first">
+        </label>
+
+        <div class="merit-row">
+          <label>Merit SS1
+            <input name="merit_ss1" required inputmode="numeric" maxlength="12" autocomplete="off" data-digits placeholder="Enter number">
+          </label>
+          <label>Merit SS2
+            <input name="merit_ss2" required inputmode="numeric" maxlength="12" autocomplete="off" data-digits placeholder="Enter number">
+          </label>
+          <label>Merit SS3
+            <input name="merit_ss3" required inputmode="numeric" maxlength="12" autocomplete="off" data-digits placeholder="Enter number">
+          </label>
+        </div>
+        <p class="hint">Numbers only. Enter 0 if you have none.</p>
+
+        <label class="wide">Anything else we should know?
+          <textarea name="notes" rows="3" maxlength="500"></textarea>
+        </label>
+        <button type="submit">Submit registration</button>
+        <p id="reg-status" role="status"></p>
+      </form>
+      <p class="admin-note">Need help or made a mistake? Contact the administrator on Discord: <strong>mikulynx</strong></p>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> ShuShu Guild · Stronger Alliance, Greater Victory<br>Contact administrator on Discord: <strong>mikulynx</strong></footer>
+
+<script src="js/adblock.js"></script>
+<script src="js/regis4.js"></script>
+</body>
+</html>

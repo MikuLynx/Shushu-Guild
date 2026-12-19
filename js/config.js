@@ -8,6 +8,12 @@ window.REGISTRATION_OPEN = false;
 //    (see the setup steps). Leave "" until it is ready.
 window.SHEET_URL = "https://script.google.com/macros/s/AKfycbzPiTsidtqgk46sDp1iBgYXA0pzuxphzWBka9QEpzaLDmQwakjiVRGVLBC2X__NxKtffA/exec";
 
+// SEASON 4 (regis4.html / season4.html)
+// REGISTRATION4_OPEN: true = Season 4 form is open, false = "not open yet" notice.
+window.REGISTRATION4_OPEN = false;
+// Season 4 uses its OWN Google Sheet + Apps Script (Code_Season4.gs). Paste its web app URL here.
+window.SHEET_URL_S4 = "https://script.google.com/macros/s/AKfycbzhx4TaLeO-0QV3ZTZC9qGS3WEv6K_RBDBr_Lriic9NILrVY0GOGF3J7MTyIf6GIj1O/exec";
+
 // 2) Schedule — Han-Wei Clash. Times are in UTC, format "YYYY-MM-DD HH:MM".
 //    Visitors see them converted to their own time zone automatically.
 window.SCHEDULE = [

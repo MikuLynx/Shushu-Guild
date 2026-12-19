@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Season 4 Roster — ShuShu Guild</title>
+<meta name="description" content="ShuShu Guild Season 4 roster: approved members by SS3 server.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/config.js"></script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">ShuShu <span>Guild</span></a>
+  <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('open')">☰</button>
+  <nav>
+    <a href="index.html#schedule">Schedule</a>
+    <a href="index.html#news">News</a>
+    <a href="season4.html">Roster</a>
+    <a href="regis4.html" class="cta">Registration Season 4</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-hero"></div>
+
+  <section class="panel wide roster">
+    <div class="r-head">
+      <div>
+        <h2>Season 4 Roster</h2>
+        <p class="sub">Approved members · <span id="r-updated">loading…</span></p>
+      </div>
+      <div class="r-total">
+        <div><strong id="r-total-n">–</strong> <span>approved</span></div>
+      </div>
+    </div>
+
+    <p id="r-status" class="r-status" role="status"></p>
+
+    <div id="r-cards" class="r-cards"></div>
+
+    <div class="r-toolbar">
+      <div id="r-filter" class="r-tabs"></div>
+      <input type="search" id="r-search" placeholder="Search name…" maxlength="40" aria-label="Search name">
+    </div>
+    <div id="r-list" class="r-list"></div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> ShuShu Guild · Stronger Alliance, Greater Victory<br>Contact administrator on Discord: <strong>mikulynx</strong></footer>
+
+<script src="js/roster4.js"></script>
+</body>
+</html>

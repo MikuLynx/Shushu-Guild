@@ -10,7 +10,7 @@ window.SHEET_URL = "https://script.google.com/macros/s/AKfycbzPiTsidtqgk46sDp1iB
 
 // SEASON 4 (regis4.html / season4.html)
 // REGISTRATION4_OPEN: true = Season 4 form is open, false = "not open yet" notice.
-window.REGISTRATION4_OPEN = false;
+window.REGISTRATION4_OPEN = true;
 // Season 4 uses its OWN Google Sheet + Apps Script (Code_Season4.gs). Paste its web app URL here.
 window.SHEET_URL_S4 = "https://script.google.com/macros/s/AKfycbzhx4TaLeO-0QV3ZTZC9qGS3WEv6K_RBDBr_Lriic9NILrVY0GOGF3J7MTyIf6GIj1O/exec";
 

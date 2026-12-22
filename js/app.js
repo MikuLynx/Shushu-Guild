@@ -1,5 +1,5 @@
-// Registration switch (js/config.js: window.REGISTRATION_OPEN = false) -> nav button says "Registration Full"
-if (window.REGISTRATION_OPEN === false) {
+// Registration switch (js/config.js: window.REGISTRATION4_OPEN = false) -> nav button says "Registration Full"
+if (window.REGISTRATION4_OPEN !== true) {
   document.querySelectorAll('nav a.cta, a.register-btn').forEach(a => {
     a.textContent = 'Registration Full'; a.setAttribute('href', 'regis_full.html'); if (a.classList.contains('register-btn')) a.classList.add('is-full');
   });
